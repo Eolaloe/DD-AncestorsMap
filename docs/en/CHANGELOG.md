@@ -7,6 +7,12 @@ This follows the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format
 
 There were no public releases for 1.0.0, 1.0.1 or 1.1.1; 1.0.2 was the first public release.
 
+## [1.7.3] - 2026-12-01
+
+### Bug fixes
+- Skin Spine Separation not applying in the Shard Mercenary status panel ([#7](https://github.com/Eolaloe/DD-AncestorsMap/issues/7))
+- Skin Spine Separation not applying to hero sprites in the app's tooltips and cards
+
 ## [1.7.2] - 2026-11-25
 
 ### Improvements
