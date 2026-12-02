@@ -7,6 +7,14 @@ This follows the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format
 
 There were no public releases for 1.0.0, 1.0.1 or 1.1.1; 1.0.2 was the first public release.
 
+## [1.7.4] - 2026-12-02
+
+### Improvements
+- In-app screen guide (question-mark button) taken down while a new guide is prepared
+
+### New features
+- DD1 Mod Manager language pack (Korean, Simplified Chinese, Japanese) now ships with each release as a separate download
+
 ## [1.7.3] - 2026-12-01
 
 ### Bug fixes

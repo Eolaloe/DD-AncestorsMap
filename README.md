@@ -124,7 +124,9 @@ See the [user guide](docs/en/guide.md) for instructions.
 2. Extract it to any folder.
 3. Load your save in the game, then run `AncestorsMap.exe`. If the runtime is missing, you’ll get an installation prompt.
 
-New here? The question-mark button opens a guided tour with 31 steps across seven chapters. See the [user guide](docs/en/guide.md) for full instructions.
+New here? See the [user guide](docs/en/guide.md) for full instructions.
+
+Each release also includes `DD1MM_LanguagePack_0.9.22-r1.zip`: an unofficial translation of the official Darkest Dungeon Mod Manager (DD1 Mod Manager) into Korean, Simplified Chinese and Japanese. It is separate from Ancestor's Map — extract it and run `Setup.bat`.
 
 ### Requirements & compatibility
 
@@ -178,7 +180,7 @@ See the [user guide](docs/en/guide.md) for details on safety and input controls.
 | 1.4 (1.4.0) | Support for game version 28385 (Steam and DRM-free), with the combat rules added by the modding update. |
 | 1.5 (1.5.0 ~ 1.5.3) | GOG support, more accurate combat numbers (most approximate values now exact), Death's Door death chance, frame limit notice. |
 | 1.6 (1.6.0 ~ 1.6.2) | Skin Spine Separation (skin mods with different spines on the same class), Inventory Stacking, Disable Courtyard Town Event, Auto-collect Journals, Expedition Level Limit, Virtue : Affliction Ratio. |
-| 1.7 (1.7.0 ~ 1.7.3) | Trinket Sort, class portraits on class trinkets, Skip Narration. |
+| 1.7 (1.7.0 ~ 1.7.4) | Trinket Sort, class portraits on class trinkets, Skip Narration. |
 
 For details on each version, see the [full changelog](docs/en/CHANGELOG.md) and [Releases](https://github.com/Eolaloe/DD-AncestorsMap/releases).
 

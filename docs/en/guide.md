@@ -103,7 +103,7 @@ Overlay mode folds the app window into a single candle button and **adds a trans
 
 1. Download `AncestorsMap.zip` from the [latest release](https://github.com/Eolaloe/DD-AncestorsMap/releases/latest) and extract it to any folder.
 2. Run `AncestorsMap.exe`. If the **.NET 8 Desktop Runtime** is missing, an installation prompt appears.
-3. Launch the game and the app finds your save automatically. On your first run, try the question-mark button in the top-right corner.
+3. Launch the game and the app finds your save automatically.
 
 ## Requirements & compatibility
 
@@ -152,7 +152,7 @@ The app checks for a new version at startup. Click the signature in the top-left
 | Click a column on an automatic card | Choose a curio, obstacle or hunger option, or select a hero to disarm a trap |
 | Click a supply row, then again within 3 seconds | Preview the purchase, then auto-buy |
 | Drag a window edge / top slider | Resize / adjust background opacity |
-| Question mark / hover over or click the signature | Screen guide / controls list or app info |
+| Hover over or click the signature | Controls list or app info |
 
 Shortcuts over the game work while its window is active. The app handles `[I]` only while you are idle in a dungeon; otherwise the key keeps its normal game function. In the app itself, <code>[ &#96; ]</code>, `[Home]` and `[End]` also work; `[Backspace]` deletes text when the search field contains any. Buying and sorting bring the game to the front. Room movement, card choices and trap disarming also require the game window to be active.
 
@@ -160,7 +160,7 @@ In overlay mode, `[Backspace]`, `[Home]` and `[End]` switch the side panel betwe
 
 ## Screen guide
 
-Use the question mark to explore getting started, the map, exploration choices, combat, expedition management, town preparation, and records and reference. The first six chapters use recorded example scenes, so you can view them without running the game. The final chapter opens your own records and reference views. When a step supports mouse interaction, hover inside the gold outlines. Click a darkened area or switch to overlay mode to close the guide.
+The in-app screen guide is being rebuilt. Since 1.7.4 the question-mark button is greyed out.
 
 ## Known limitations
 
