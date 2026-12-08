@@ -7,6 +7,17 @@ This follows the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format
 
 There were no public releases for 1.0.0, 1.0.1 or 1.1.1; 1.0.2 was the first public release.
 
+## [1.8.0] - 2026-12-08
+
+### New features
+- Torch hotkeys (always on) — Shift + T lowers the torch, Shift + Ctrl + T snuffs it
+- One-handed controls — play expeditions from the keyboard (combat, room movement, curio · obstacle · trap cards, the loot window, camping, inventory, abandon / complete expedition prompts), alongside the usual mouse controls (on by default)
+- Roster quick navigation — a scrollbar beside the hero roster in the Hamlet and on the embark screen (Home · End · Page Up · Page Down), with a tick and a badge for each group when the roster is sorted by level or class
+
+### Bug fixes
+- Skin Spine Separation not applying while camping
+- Auto torch with Darkness (0) kept could use food by mistake when entering camp
+
 ## [1.7.4] - 2026-12-02
 
 ### Improvements

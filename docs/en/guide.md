@@ -77,6 +77,8 @@ Overlay mode folds the app window into a single candle button and **adds a trans
 
 - **Camping** — The scouting line becomes the nighttime ambush chance. If a class flashback battle is scheduled, it shows that instead. These are chances, not a prediction of the ambush roll.
 
+- **One-handed controls (1.8.0)** — Play expeditions from the keyboard in overlay mode (on by default — Show or hide overlays › Other › One-handed controls). In combat, number keys pick a skill, A / D pick a target and Space confirms; to move between rooms, hold W / A / S / D and press Space. Curio, obstacle and trap cards, the loot window, camping, inventory items and the abandon / complete expedition prompts work from the keys too. The usual mouse controls keep working; turning the option off returns to the game's own controls. The on-screen control guide and hover help show the keys.
+
 ### Party and trinket presets
 
 - **Party Presets** — Open the arrow beside the roster on the quest select screen in overlay mode. Save parties separately for each save file, then click **Form party** to fill the embark slots. Register heroes by dragging them from the roster or embark slots, or save the current party.
@@ -99,6 +101,8 @@ Overlay mode folds the app window into a single candle button and **adds a trans
 
 - **Town meter (1.3.2)** — The overlay meter opens briefly when you enter town, then folds to its header strip. Hover over the strip to reopen it; it stays open while the pointer is on the table.
 
+- **Roster quick navigation (1.8.0)** — In overlay mode, a scrollbar appears to the left of the hero roster in the Hamlet and on the embark screen (the game's roster frame and arrows move slightly left to make room). Drag the handle, click the bar, use the wheel or press `[Home]` / `[End]` / `[Page Up]` / `[Page Down]` to move the roster. When the roster is sorted by level or class, gold ticks mark each group and `[Page Up]` / `[Page Down]` jump between them; hover the bar or the roster to see each group's level or class badge.
+
 ## Installation
 
 1. Download `AncestorsMap.zip` from the [latest release](https://github.com/Eolaloe/DD-AncestorsMap/releases/latest) and extract it to any folder.
@@ -116,12 +120,12 @@ Overlay mode folds the app window into a single candle button and **adds a trans
 
 | Memory access | Scope |
 |---|---|
-| **Read** | Reads the current game state for maps, combat information and other features. Only the two features below write directly to game memory. |
-| **Write — Speed settings** | Changes the selected speed values. Original values are recorded before changes and restored when you reset or close the app normally. |
-| **Write — Hide the Butcher’s Circus** | Changes only the icon’s display coordinates. Original coordinates are restored when you turn hiding off or close the app normally. |
+| **Read** | Reads the current game state for maps, combat information and other features. |
+| **Write** | Changes only the values each feature needs: Speed settings · Hide the Butcher’s Circus · Disable Courtyard Town Event · Auto-collect Journals · Expedition Level Limit · Inventory Stacking · Virtue : Affliction Ratio · Skip Narration. Original values are recorded first and restored when you turn the feature off or close the app normally (Skip Narration changes a value the game resets on every loading screen, so there is nothing to restore). Roster quick navigation changes the roster scroll position and the on-screen position of the roster frame and arrows. These are screen values that are never saved; the frame and arrows return to their original place whenever the game opens the Hamlet screen anew. |
+| **Hooking** | Loads a module into the running game for these only. Skin Spine Separation: changes only which spine and effects each hero uses; nothing is saved, and it is gone when the game closes. Trinket Sort: runs the game's own trinket inventory sort in the chosen stat order; like the game's sort buttons, only the order of stored trinkets changes. |
 
-- **Game files and saves** — The app does not write to them directly or inject code into the game process. Its own settings and expedition records are stored separately.
-- **Input helpers operate the game.** Moving between rooms, choosing card options, using items, disarming traps, buying, sorting, restoring party order, forming parties and equipping trinkets all send clicks, keystrokes or drag-and-drop input to the game. The game may save the results of these actions as part of its normal saves.
+- **Game files and saves** — The app does not write to them directly (the only module loaded into the game process is the Hooking row above). Its own settings and expedition records are stored separately.
+- **Input helpers operate the game.** Moving between rooms, choosing card options, using items, disarming traps, buying, sorting, restoring party order, forming parties, equipping trinkets and one-handed controls all send clicks, keystrokes or drag-and-drop input to the game. The game may save the results of these actions as part of its normal saves.
 - Auto stop before traps sends key or mouse-button releases and blocks repeated movement-key input. It is **on by default**, controlled by the trap counter. Automatic party reordering after battle is also **on by default**, controlled by the party button.
 - Even hovering over the bag for sell values can send `[Tab]` to open the inventory if the game is showing its map panel during exploration. Some display features therefore also send input.
 - Do not move the mouse during auto-buy or sorting. Do not hold `[Shift]` while sorting: it overlaps with the game's discard action, so the app will not perform the drag.
@@ -139,6 +143,9 @@ The app checks for a new version at startup. Click the signature in the top-left
 | First button in the overlay side panel | Open Speed settings |
 | − / + buttons, mouse wheel or direct number entry in Speed settings | Adjust the multiplier |
 | `[Q]` / `[E]` or building arrows | Previous / next building while a building window is open; locked buildings are skipped |
+| `[Shift]` + `[T]` / `[Shift]` + `[Ctrl]` + `[T]` | Lower / snuff the torch during an expedition (works even with one-handed controls off) |
+| `[Home]` · `[End]` · `[Page Up]` · `[Page Down]` | With roster quick navigation showing in the Hamlet or on the embark screen (overlay mode): roster top · bottom · one screen up · down (previous · next sort tick when ticks are shown) |
+| One-handed controls (during an expedition) | W / S switch focus between exploring and the inventory, A / D choose, Q / E switch hero, Space confirms, V firewood, B food, Z retreat or abandon — see the on-screen control guide |
 | <code>[ &#96; ]</code> or the diamond button | Toggle overlay mode — the app window folds into the candle button and the information moves onto the game screen; clicking the candle also returns |
 | `[Backspace]` | Return to the main view: town heroes / provisions / dungeon map / battle screen |
 | `[Home]` / `[End]` | Open or close the Codex / Activity Log |
@@ -156,7 +163,7 @@ The app checks for a new version at startup. Click the signature in the top-left
 
 Shortcuts over the game work while its window is active. The app handles `[I]` only while you are idle in a dungeon; otherwise the key keeps its normal game function. In the app itself, <code>[ &#96; ]</code>, `[Home]` and `[End]` also work; `[Backspace]` deletes text when the search field contains any. Buying and sorting bring the game to the front. Room movement, card choices and trap disarming also require the game window to be active.
 
-In overlay mode, `[Backspace]`, `[Home]` and `[End]` switch the side panel between the meter, Codex and activity log tabs during an expedition; in town they keep their game functions.
+In overlay mode, `[Backspace]`, `[Home]` and `[End]` switch the side panel between the meter, Codex and activity log tabs during an expedition; in town they keep their game functions, except that `[Home]` and `[End]` move the roster while roster quick navigation is showing (the keys still reach the game).
 
 ## Screen guide
 

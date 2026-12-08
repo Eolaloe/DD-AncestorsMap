@@ -54,6 +54,7 @@ Free for personal use · Mod support · No direct changes to game files. See [Sa
 <li><b>Trinket Sort</b><br><sub>Sort stored trinkets by stat · class portraits on class trinkets</sub></li>
 <li><b>Random party selection</b></li>
 <li><b>Recommended provisions and auto-buy</b><br><sub>Buy recommended amounts; sell surplus</sub></li>
+<li><b>Roster quick navigation</b><br><sub>Scrollbar beside the roster · Home · End · Page Up · Page Down · ticks for level and class sorting</sub></li>
 </ul>
 </td>
 </tr>
@@ -74,11 +75,12 @@ Free for personal use · Mod support · No direct changes to game files. See [Sa
 <li><b>Provisions usage summary</b><br><sub>List and count the places where each provision can be used</sub></li>
 <li><b>Automatic stops before traps</b></li>
 <li><b>Auto-switch at curios</b><br><sub>Automatically select the Antiquarian</sub></li>
-<li><b>Auto torch</b><br><sub>Maintain chosen light level or darkness</sub></li>
+<li><b>Auto torch</b><br><sub>Maintain chosen light level or darkness · Shift + T lowers, Shift + Ctrl + T snuffs</sub></li>
 <li><b>Scouting and nighttime ambush chances</b></li>
 <li><b>Inventory sorting and sell values</b><br><sub>Merge stacks and organize items</sub></li>
 <li><b>Auto-collect Journals</b><br><sub>Journal pages register as soon as they drop</sub></li>
 <li><b>Expedition Level Limit</b><br><sub>Default · Relaxed · Removed</sub></li>
+<li><b>One-handed controls</b><br><sub>Most expedition actions from the keyboard (W · A · S · D · Q · E · Space), alongside the mouse</sub></li>
 <li><b>Activity log and meter</b><br><sub>Meters for combat, exploration and each hero’s contributions over your last 10 expeditions</sub></li>
 </ul>
 </td>
@@ -152,7 +154,7 @@ Each release also includes `DD1MM_LanguagePack_0.9.22-r1.zip`: an unofficial tra
 | Memory access | Scope |
 |---|---|
 | **Read** | Reads the current game state for maps, combat information and other features. |
-| **Write** | Changes only the values each feature needs: Speed settings · Hide the Butcher’s Circus · Disable Courtyard Town Event · Auto-collect Journals · Expedition Level Limit · Inventory Stacking · Virtue : Affliction Ratio · Skip Narration. Original values are recorded first and restored when you turn the feature off or close the app normally (Skip Narration changes a value the game resets on every loading screen, so there is nothing to restore). |
+| **Write** | Changes only the values each feature needs: Speed settings · Hide the Butcher’s Circus · Disable Courtyard Town Event · Auto-collect Journals · Expedition Level Limit · Inventory Stacking · Virtue : Affliction Ratio · Skip Narration. Original values are recorded first and restored when you turn the feature off or close the app normally (Skip Narration changes a value the game resets on every loading screen, so there is nothing to restore). Roster quick navigation changes the roster scroll position and the on-screen position of the roster frame and arrows. These are screen values that are never saved; the frame and arrows return to their original place whenever the game opens the Hamlet screen anew. |
 | **Hooking** | Loads a module into the running game for these only. Skin Spine Separation: changes only which spine and effects each hero uses; nothing is saved, and it is gone when the game closes. Trinket Sort: runs the game's own trinket inventory sort in the chosen stat order; like the game's sort buttons, only the order of stored trinkets changes. |
 
 - No direct writes to game files or saves.
@@ -181,6 +183,7 @@ See the [user guide](docs/en/guide.md) for details on safety and input controls.
 | 1.5 (1.5.0 ~ 1.5.3) | GOG support, more accurate combat numbers (most approximate values now exact), Death's Door death chance, frame limit notice. |
 | 1.6 (1.6.0 ~ 1.6.2) | Skin Spine Separation (skin mods with different spines on the same class), Inventory Stacking, Disable Courtyard Town Event, Auto-collect Journals, Expedition Level Limit, Virtue : Affliction Ratio. |
 | 1.7 (1.7.0 ~ 1.7.4) | Trinket Sort, class portraits on class trinkets, Skip Narration. |
+| 1.8 (1.8.0) | One-handed controls, roster quick navigation, torch hotkeys. |
 
 For details on each version, see the [full changelog](docs/en/CHANGELOG.md) and [Releases](https://github.com/Eolaloe/DD-AncestorsMap/releases).
 
