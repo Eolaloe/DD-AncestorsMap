@@ -46,8 +46,9 @@ Overlay mode folds the app window into a single candle button and **adds a trans
 ### Additional map and town settings
 
 - Scouting automatically switches to the map tab. Scouting waves and tile reveal animations appear in both window and overlay modes.
-- Use the curio icon below the map to hide details of unvisited curios and their entries in the supply tally. This setting is independent of the full-map and battle-information toggles.
+- Use the curio icon below the map to hide details of unvisited curios and their entries in the supply tally. This setting is independent of the full-map and battle-information toggles. Even when hidden, quest curios are still told apart from ordinary curios.
 - The fifth button on the overlay map toggles auto-hide for the object counters and supply totals: off keeps them visible; on hides them automatically. Hover over the map’s bottom-left corner for 0.5 seconds to slide them into view. They slide down about 1 second after you leave. While hidden, an arrow (the same icon used in the game) appears at the map’s bottom-left corner.
+- With **Map** turned off in the overlay settings, you can use the vanilla map together with the object counters.
 - The combat, curio preview, auto-stop before traps and hunger tile checkboxes in overlay settings share the existing map toggle settings.
 - Town settings let you hide trinket presets or automatically close the trinket inventory and hero window after applying one. **Hide The Butcher's Circus** under miscellaneous settings is off by default and hides only the town icon.
 
@@ -79,6 +80,8 @@ Overlay mode folds the app window into a single candle button and **adds a trans
 
 - **One-handed controls (1.8.0)** — Play expeditions from the keyboard in overlay mode (on by default — Show or hide overlays › Other › One-handed controls). In combat, number keys pick a skill, A / D pick a target and Space confirms; to move between rooms, hold W / A / S / D and press Space. Curio, obstacle and trap cards, the loot window, camping, inventory items and the abandon / complete expedition prompts work from the keys too. The usual mouse controls keep working; turning the option off returns to the game's own controls. The on-screen control guide and hover help show the keys.
 
+- **Full-Light Colours (1.8.5)** — Keeps the screen's colours at full light regardless of the current torch level (off by default — Show or hide overlays › Other › Full-Light Colours). The torch level and its effects stay as they are.
+
 ### Party and trinket presets
 
 - **Party Presets** — Open the arrow beside the roster on the quest select screen in overlay mode. Save parties separately for each save file, then click **Form party** to fill the embark slots. Register heroes by dragging them from the roster or embark slots, or save the current party.
@@ -103,6 +106,8 @@ Overlay mode folds the app window into a single candle button and **adds a trans
 
 - **Roster quick navigation (1.8.0)** — In overlay mode, a scrollbar appears to the left of the hero roster in the Hamlet and on the embark screen (the game's roster frame and arrows move slightly left to make room). Drag the handle, click the bar, use the wheel or press `[Home]` / `[End]` / `[Page Up]` / `[Page Down]` to move the roster. When the roster is sorted by level or class, gold ticks mark each group and `[Page Up]` / `[Page Down]` jump between them; hover the bar or the roster to see each group's level or class badge.
 
+- **Previous skin (1.8.5)** — Right-click the skin button in the hero window to go back one skin (left-click still goes forward).
+
 ## Installation
 
 1. Download `AncestorsMap.zip` from the [latest release](https://github.com/Eolaloe/DD-AncestorsMap/releases/latest) and extract it to any folder.
@@ -121,8 +126,8 @@ Overlay mode folds the app window into a single candle button and **adds a trans
 | Memory access | Scope |
 |---|---|
 | **Read** | Reads the current game state for maps, combat information and other features. |
-| **Write** | Changes only the values each feature needs: Speed settings · Hide the Butcher’s Circus · Disable Courtyard Town Event · Auto-collect Journals · Expedition Level Limit · Inventory Stacking · Virtue : Affliction Ratio · Skip Narration. Original values are recorded first and restored when you turn the feature off or close the app normally (Skip Narration changes a value the game resets on every loading screen, so there is nothing to restore). Roster quick navigation changes the roster scroll position and the on-screen position of the roster frame and arrows. These are screen values that are never saved; the frame and arrows return to their original place whenever the game opens the Hamlet screen anew. |
-| **Hooking** | Loads a module into the running game for these only. Skin Spine Separation: changes only which spine and effects each hero uses; nothing is saved, and it is gone when the game closes. Trinket Sort: runs the game's own trinket inventory sort in the chosen stat order; like the game's sort buttons, only the order of stored trinkets changes. |
+| **Write** | Changes only the values each feature needs: Speed settings · Hide the Butcher’s Circus · Disable Courtyard Town Event · Auto-collect Journals · Expedition Level Limit · Inventory Stacking · Virtue : Affliction Ratio · Skip Narration. Original values are recorded first and restored when you turn the feature off or close the app normally (Skip Narration changes a value the game resets on every loading screen, so there is nothing to restore). Roster quick navigation changes the roster scroll position and the on-screen position of the roster frame and arrows. These are screen values that are never saved; the frame and arrows return to their original place whenever the game opens the Hamlet screen anew. Previous skin lowers that hero's skin number by one only when you right-click the skin button, so the game's next-skin step lands on the previous skin. |
+| **Hooking** | Loads a module into the running game for these only. Skin Spine Separation: changes only which spine and effects each hero uses; nothing is saved, and it is gone when the game closes. Trinket Sort: runs the game's own trinket inventory sort in the chosen stat order; like the game's sort buttons, only the order of stored trinkets changes. Skin display: draws hero skins more sharply, and with Full-Light Colours on, picks the full-light stage for the dungeon colours only. Game values such as the torch level are not changed. |
 
 - **Game files and saves** — The app does not write to them directly (the only module loaded into the game process is the Hooking row above). Its own settings and expedition records are stored separately.
 - **Input helpers operate the game.** Moving between rooms, choosing card options, using items, disarming traps, buying, sorting, restoring party order, forming parties, equipping trinkets and one-handed controls all send clicks, keystrokes or drag-and-drop input to the game. The game may save the results of these actions as part of its normal saves.
@@ -143,6 +148,7 @@ The app checks for a new version at startup. Click the signature in the top-left
 | First button in the overlay side panel | Open Speed settings |
 | − / + buttons, mouse wheel or direct number entry in Speed settings | Adjust the multiplier |
 | `[Q]` / `[E]` or building arrows | Previous / next building while a building window is open; locked buildings are skipped |
+| Right-click the skin button in the hero window | Previous skin (left-click: next skin) |
 | `[Shift]` + `[T]` / `[Shift]` + `[Ctrl]` + `[T]` | Lower / snuff the torch during an expedition (works even with one-handed controls off) |
 | `[Home]` · `[End]` · `[Page Up]` · `[Page Down]` | With roster quick navigation showing in the Hamlet or on the embark screen (overlay mode): roster top · bottom · one screen up · down (previous · next sort tick when ticks are shown) |
 | One-handed controls (during an expedition) | W / S switch focus between exploring and the inventory, A / D choose, Q / E switch hero, Space confirms, V firewood, B food, Z retreat or abandon — see the on-screen control guide |

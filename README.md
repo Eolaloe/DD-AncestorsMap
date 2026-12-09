@@ -37,6 +37,8 @@ Free for personal use · Mod support · No direct changes to game files. See [Sa
 <li><b>Codex</b><br><sub>Enemy, trinket, quirk and disease search</sub></li>
 <li><b>Four languages</b><br><sub>Uses the game’s official terminology</sub></li>
 <li><b>Skin Spine Separation</b><br><sub>Use skin mods with different spines on the same class at once</sub></li>
+<li><b>Previous skin</b><br><sub>Right-click the skin button in the hero window</sub></li>
+<li><b>High-resolution skins</b><br><sub>Sharper skins with less jaggedness</sub></li>
 <li><b>Inventory Stacking</b><br><sub>Adjust stack sizes for base game and mod items</sub></li>
 <li><b>Skip Narration</b><br><sub>Skip the loading screen that waits for the Ancestor's narration on boss and story quests</sub></li>
 </ul>
@@ -68,7 +70,7 @@ Free for personal use · Mod support · No direct changes to game files. See [Sa
 <li><b>Full map reveal</b><br><sub>Preview unexplored areas</sub></li>
 <li><b>Spoiler controls</b><br><sub>Revealed areas only; hide enemy info</sub></li>
 <li><b>Quest progress and routes</b><br><sub>Paths to objectives, keys and boss rooms</sub></li>
-<li><b>Object counters</b><br><sub>Remaining battles, curios and traps</sub></li>
+<li><b>Object counters</b><br><sub>Remaining battles, curios and traps; also shown under the vanilla map when the overlay map is off</sub></li>
 <li><b>Special encounters</b><br><sub>Spawn chances and confirmed locations</sub></li>
 <li><b>Click rooms on the map to move</b></li>
 <li><b>Object details and interaction cards</b><br><sub>Compare outcomes and odds; make choices directly on the card</sub></li>
@@ -76,6 +78,7 @@ Free for personal use · Mod support · No direct changes to game files. See [Sa
 <li><b>Automatic stops before traps</b></li>
 <li><b>Auto-switch at curios</b><br><sub>Automatically select the Antiquarian</sub></li>
 <li><b>Auto torch</b><br><sub>Maintain chosen light level or darkness · Shift + T lowers, Shift + Ctrl + T snuffs</sub></li>
+<li><b>Full-Light Colours</b><br><sub>Full-light colours whatever the torch level</sub></li>
 <li><b>Scouting and nighttime ambush chances</b></li>
 <li><b>Inventory sorting and sell values</b><br><sub>Merge stacks and organize items</sub></li>
 <li><b>Auto-collect Journals</b><br><sub>Journal pages register as soon as they drop</sub></li>
@@ -154,8 +157,8 @@ Each release also includes `DD1MM_LanguagePack_0.9.22-r1.zip`: an unofficial tra
 | Memory access | Scope |
 |---|---|
 | **Read** | Reads the current game state for maps, combat information and other features. |
-| **Write** | Changes only the values each feature needs: Speed settings · Hide the Butcher’s Circus · Disable Courtyard Town Event · Auto-collect Journals · Expedition Level Limit · Inventory Stacking · Virtue : Affliction Ratio · Skip Narration. Original values are recorded first and restored when you turn the feature off or close the app normally (Skip Narration changes a value the game resets on every loading screen, so there is nothing to restore). Roster quick navigation changes the roster scroll position and the on-screen position of the roster frame and arrows. These are screen values that are never saved; the frame and arrows return to their original place whenever the game opens the Hamlet screen anew. |
-| **Hooking** | Loads a module into the running game for these only. Skin Spine Separation: changes only which spine and effects each hero uses; nothing is saved, and it is gone when the game closes. Trinket Sort: runs the game's own trinket inventory sort in the chosen stat order; like the game's sort buttons, only the order of stored trinkets changes. |
+| **Write** | Changes only the values each feature needs: Speed settings · Hide the Butcher’s Circus · Disable Courtyard Town Event · Auto-collect Journals · Expedition Level Limit · Inventory Stacking · Virtue : Affliction Ratio · Skip Narration. Original values are recorded first and restored when you turn the feature off or close the app normally (Skip Narration changes a value the game resets on every loading screen, so there is nothing to restore). Roster quick navigation changes the roster scroll position and the on-screen position of the roster frame and arrows. These are screen values that are never saved; the frame and arrows return to their original place whenever the game opens the Hamlet screen anew. Previous skin lowers that hero's skin number by one only when you right-click the skin button, so the game's next-skin step lands on the previous skin. |
+| **Hooking** | Loads a module into the running game for these only. Skin Spine Separation: changes only which spine and effects each hero uses; nothing is saved, and it is gone when the game closes. Trinket Sort: runs the game's own trinket inventory sort in the chosen stat order; like the game's sort buttons, only the order of stored trinkets changes. Skin display: draws hero skins more sharply, and with Full-Light Colours on, picks the full-light stage for the dungeon colours only. Game values such as the torch level are not changed. |
 
 - No direct writes to game files or saves.
   App settings and expedition records are stored separately.
@@ -183,7 +186,7 @@ See the [user guide](docs/en/guide.md) for details on safety and input controls.
 | 1.5 (1.5.0 ~ 1.5.3) | GOG support, more accurate combat numbers (most approximate values now exact), Death's Door death chance, frame limit notice. |
 | 1.6 (1.6.0 ~ 1.6.2) | Skin Spine Separation (skin mods with different spines on the same class), Inventory Stacking, Disable Courtyard Town Event, Auto-collect Journals, Expedition Level Limit, Virtue : Affliction Ratio. |
 | 1.7 (1.7.0 ~ 1.7.4) | Trinket Sort, class portraits on class trinkets, Skip Narration. |
-| 1.8 (1.8.0) | One-handed controls, roster quick navigation, torch hotkeys. |
+| 1.8 (1.8.0 ~ 1.8.5) | One-handed controls, roster quick navigation, torch hotkeys, previous skin, Full-Light Colours, high-resolution skins. |
 
 For details on each version, see the [full changelog](docs/en/CHANGELOG.md) and [Releases](https://github.com/Eolaloe/DD-AncestorsMap/releases).
 

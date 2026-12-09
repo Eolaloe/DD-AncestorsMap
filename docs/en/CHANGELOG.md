@@ -7,6 +7,21 @@ This follows the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format
 
 There were no public releases for 1.0.0, 1.0.1 or 1.1.1; 1.0.2 was the first public release.
 
+## [1.8.5] - 2026-12-11
+
+### New features
+- Previous skin — right-click the skin button in the hero window to go back one skin (left-click still goes forward)
+- Full-Light Colours — keeps the screen's colours at full light regardless of the current torch level (off by default)
+- High-resolution skins — sharper skins with less jaggedness
+
+### Improvements
+- With "Map" turned off in the overlay settings, the vanilla map can be used together with the object counters
+- Even with Curio previews off, quest objective curios are told apart from ordinary curios
+- Roster quick navigation — the category markers on the scrollbar no longer vanish as easily when you only swap expedition party members
+
+### Bug fixes
+- Trinket presets stopped working because a tutorial window was falsely detected
+
 ## [1.8.0] - 2026-12-08
 
 ### New features
