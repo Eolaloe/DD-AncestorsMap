@@ -7,6 +7,19 @@ This follows the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format
 
 There were no public releases for 1.0.0, 1.0.1 or 1.1.1; 1.0.2 was the first public release.
 
+## [1.9.0] - 2026-12-14
+
+### Improvements
+- Vanilla-style UI — overlay tooltips, the mouse cursor and the overall look fit the vanilla game; curio, obstacle, hunger, trap and battle previews appear on the game's own windows or in pop-up windows beside them (on by default)
+- Auto Targeting — in one-handed controls, choose whether picking a skill moves the cursor to the first target (off by default)
+- Curio item order — curio windows start with the carried item most likely to give a good result
+- Trinket Presets — more stable trinket preset logic
+
+### Bug fixes
+- With mods that add trinket slots, using a trinket preset stopped equipping partway
+- Trinket presets did not work on the provisions screen
+- While a trinket preset was equipping trinkets, the mouse lock could be released partway
+
 ## [1.8.5] - 2026-12-11
 
 ### New features

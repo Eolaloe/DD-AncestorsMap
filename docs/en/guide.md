@@ -80,6 +80,10 @@ Overlay mode folds the app window into a single candle button and **adds a trans
 
 - **One-handed controls (1.8.0)** — Play expeditions from the keyboard in overlay mode (on by default — Show or hide overlays › Other › One-handed controls). In combat, number keys pick a skill, A / D pick a target and Space confirms; to move between rooms, hold W / A / S / D and press Space. Curio, obstacle and trap cards, the loot window, camping, inventory items and the abandon / complete expedition prompts work from the keys too. The usual mouse controls keep working; turning the option off returns to the game's own controls. The on-screen control guide and hover help show the keys.
 
+- **Vanilla-style UI (1.9.0)** — Overlay tooltips, the mouse cursor and the overall look fit the vanilla game: tooltips use the game's tooltip frame, font and colours and open right beside what you point at, and the overlay uses the game's cursor (including cursor mods). Curio, obstacle and hunger previews are drawn onto the game's own windows, and trap and battle previews open in pop-up windows beside them; in curio windows, ▲ · ▼ switch the item to use and clicking the slot uses it (on by default — Show or hide overlays › Exploration › Vanilla-style UI; turn it off for the previous cards).
+
+- **Auto Targeting (1.9.0)** — In one-handed controls, choose whether picking a skill moves the cursor to the first target. When off, A / D pick targets starting from the caster or the first / last rank (off by default — Show or hide overlays › Other › Auto Targeting).
+
 - **Full-Light Colours (1.8.5)** — Keeps the screen's colours at full light regardless of the current torch level (off by default — Show or hide overlays › Other › Full-Light Colours). The torch level and its effects stay as they are.
 
 ### Party and trinket presets
