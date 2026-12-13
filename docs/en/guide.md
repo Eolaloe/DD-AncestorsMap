@@ -31,7 +31,7 @@ Overlay mode folds the app window into a single candle button and **adds a trans
 - **Virtue : Affliction ratio** — In **Show or hide overlays** › Combat › Other, change the base affliction chance of the stress check in steps of 5 with − / +. Click the numbers to return to the game value; the original value is restored when the app closes.
 - **On-screen notifications** — These show the progress and results of automatic actions, such as forming a party, equipping trinkets and buying supplies, and explain why an action stopped.
 - In overlay mode, the app is hidden from the taskbar and Alt+Tab. Opening the standalone window restores its taskbar entry.
-- The candle stays on top: click it to open the standalone window, or its X button to quit the app. Running the app again also opens the standalone window.
+- The candle stays on top: click it to open the standalone window, or its X button to quit the app. Running the app again also opens the standalone window. Left of the X, a launch button appears for each game version installed on this PC (Steam · No-Steam · GOG) while the game is not running; Steam launches through Steam, so your Steam launch options apply.
 
 ## In detail
 

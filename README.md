@@ -187,7 +187,7 @@ See the [user guide](docs/en/guide.md) for details on safety and input controls.
 | 1.6 (1.6.0 ~ 1.6.2) | Skin Spine Separation (skin mods with different spines on the same class), Inventory Stacking, Disable Courtyard Town Event, Auto-collect Journals, Expedition Level Limit, Virtue : Affliction Ratio. |
 | 1.7 (1.7.0 ~ 1.7.4) | Trinket Sort, class portraits on class trinkets, Skip Narration. |
 | 1.8 (1.8.0 ~ 1.8.5) | One-handed controls, roster quick navigation, torch hotkeys, previous skin, Full-Light Colours, high-resolution skins. |
-| 1.9 (1.9.0) | Vanilla-style UI, Auto Targeting, curio item order. |
+| 1.9 (1.9.0 ~ 1.9.1) | Vanilla-style UI, Auto Targeting, curio item order, game launch buttons. |
 
 For details on each version, see the [full changelog](docs/en/CHANGELOG.md) and [Releases](https://github.com/Eolaloe/DD-AncestorsMap/releases).
 

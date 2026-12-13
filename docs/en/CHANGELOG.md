@@ -7,6 +7,14 @@ This follows the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format
 
 There were no public releases for 1.0.0, 1.0.1 or 1.1.1; 1.0.2 was the first public release.
 
+## [1.9.1] - 2026-12-14
+
+### New features
+- Game launch buttons — launch buttons on the candle for each installed version (Steam · No-Steam · GOG); Steam launch options apply
+
+### Improvements
+- Curio loot display — loot lines show the number of draws (×N)
+
 ## [1.9.0] - 2026-12-14
 
 ### Improvements
