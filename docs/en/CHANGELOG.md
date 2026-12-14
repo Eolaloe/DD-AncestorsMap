@@ -13,6 +13,7 @@ There were no public releases for 1.0.0, 1.0.1 or 1.1.1; 1.0.2 was the first pub
 - Game launch buttons — launch buttons on the candle for each installed version (Steam · No-Steam · GOG); Steam launch options apply
 
 ### Improvements
+- Curio item row — in the vanilla-style curio window, the other items appear in a small row beside the item slot. Hover to preview, click to use. Items you don't have are marked ✕
 - Curio loot display — loot lines show the number of draws (×N)
 
 ## [1.9.0] - 2026-12-14
