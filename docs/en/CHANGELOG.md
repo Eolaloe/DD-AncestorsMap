@@ -7,6 +7,15 @@ This follows the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format
 
 There were no public releases for 1.0.0, 1.0.1 or 1.1.1; 1.0.2 was the first public release.
 
+## [1.9.2] - 2026-12-22
+
+### Improvements
+- Combat numbers — when a target is guarded, the numbers show who is guarding whom
+- Various logic improvements and bug fixes
+
+### Bug fixes
+- Object counters now include a secret room once its secret door has been revealed, even if you haven't entered the room
+
 ## [1.9.1] - 2026-12-14
 
 ### New features
