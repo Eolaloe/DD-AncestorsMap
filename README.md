@@ -39,6 +39,7 @@ Free for personal use · Mod support · No direct changes to game files. See [Sa
 <li><b>Skin Spine Separation</b><br><sub>Use skin mods with different spines on the same class at once</sub></li>
 <li><b>Previous skin</b><br><sub>Right-click the skin button in the hero window</sub></li>
 <li><b>High-resolution skins</b><br><sub>Sharper skins with less jaggedness</sub></li>
+<li><b>Hero selection area</b><br><sub>Highlight, left-click and right-click pick the same hero, even with oversized skins</sub></li>
 <li><b>Inventory Stacking</b><br><sub>Adjust stack sizes for base game and mod items</sub></li>
 <li><b>Skip Narration</b><br><sub>Skip the loading screen that waits for the Ancestor's narration on boss and story quests</sub></li>
 </ul>
@@ -158,7 +159,7 @@ Each release also includes `DD1MM_LanguagePack_0.9.22-r1.zip`: an unofficial tra
 |---|---|
 | **Read** | Reads the current game state for maps, combat information and other features. |
 | **Write** | Changes only the values each feature needs: Speed settings · Hide the Butcher’s Circus · Disable Courtyard Town Event · Auto-collect Journals · Expedition Level Limit · Inventory Stacking · Virtue : Affliction Ratio · Skip Narration. Original values are recorded first and restored when you turn the feature off or close the app normally (Skip Narration changes a value the game resets on every loading screen, so there is nothing to restore). Roster quick navigation changes the roster scroll position and the on-screen position of the roster frame and arrows. These are screen values that are never saved; the frame and arrows return to their original place whenever the game opens the Hamlet screen anew. Previous skin lowers that hero's skin number by one only when you right-click the skin button, so the game's next-skin step lands on the previous skin. |
-| **Hooking** | Loads a module into the running game for these only. Skin Spine Separation: changes only which spine and effects each hero uses; nothing is saved, and it is gone when the game closes. Trinket Sort: runs the game's own trinket inventory sort in the chosen stat order; like the game's sort buttons, only the order of stored trinkets changes. Skin display: draws hero skins more sharply, and with Full-Light Colours on, picks the full-light stage for the dungeon colours only. Game values such as the torch level are not changed. |
+| **Hooking** | Loads a module into the running game for these only. Skin Spine Separation: changes only which spine and effects each hero uses; nothing is saved, and it is gone when the game closes. Trinket Sort: runs the game's own trinket inventory sort in the chosen stat order; like the game's sort buttons, only the order of stored trinkets changes. Skin display: draws hero skins more sharply, and with Full-Light Colours on, picks the full-light stage for the dungeon colours only. Hero Selection Area: matches the area used to highlight and right-click a hero to the left-click slot; it stays until the game closes. Game values such as the torch level are not changed. |
 
 - No direct writes to game files or saves.
   App settings and expedition records are stored separately.
@@ -187,7 +188,7 @@ See the [user guide](docs/en/guide.md) for details on safety and input controls.
 | 1.6 (1.6.0 ~ 1.6.2) | Skin Spine Separation (skin mods with different spines on the same class), Inventory Stacking, Disable Courtyard Town Event, Auto-collect Journals, Expedition Level Limit, Virtue : Affliction Ratio. |
 | 1.7 (1.7.0 ~ 1.7.4) | Trinket Sort, class portraits on class trinkets, Skip Narration. |
 | 1.8 (1.8.0 ~ 1.8.5) | One-handed controls, roster quick navigation, torch hotkeys, previous skin, Full-Light Colours, high-resolution skins. |
-| 1.9 (1.9.0 ~ 1.9.2) | Vanilla-style UI, Auto Targeting, curio item order, game launch buttons. |
+| 1.9 (1.9.0 ~ 1.9.3) | Vanilla-style UI, Auto Targeting, curio item order, game launch buttons, hero selection area. |
 
 For details on each version, see the [full changelog](docs/en/CHANGELOG.md) and [Releases](https://github.com/Eolaloe/DD-AncestorsMap/releases).
 

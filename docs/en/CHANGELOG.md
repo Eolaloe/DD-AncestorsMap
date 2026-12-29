@@ -7,6 +7,15 @@ This follows the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format
 
 There were no public releases for 1.0.0, 1.0.1 or 1.1.1; 1.0.2 was the first public release.
 
+## [1.9.3] - 2026-12-29
+
+### New features
+- Hero selection area — with large skins whose art spills into neighbouring slots, highlighting, left-click and right-click now all go to the same hero (always on)
+
+### Improvements
+- One-handed controls — in combat, press Q / E to cycle through the skills you can use, including Move
+- Various logic improvements and bug fixes
+
 ## [1.9.2] - 2026-12-22
 
 ### Improvements
